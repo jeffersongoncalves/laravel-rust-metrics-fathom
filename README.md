@@ -2,6 +2,10 @@
 
 # Laravel Rust Metrics Fathom
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-metrics-fathom?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-metrics-fathom/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-metrics-fathom?style=flat-square)](LICENSE.md)
+
 [Fathom Analytics](https://usefathom.com) API client for [Laravel for Rust](https://laravel.com/rust). Read the account, manage sites, events and milestones, run aggregations and fetch current visitors.
 
 The credentials are stored in the database with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), in the same rows as the PHP package (group `metrics-fathom`).
